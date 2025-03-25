@@ -1,5 +1,5 @@
 # Docker configuration to create Tekton Results watcher image
-FROM registry.access.redhat.com/ubi9/go-toolset:1.22.9 AS builder
+FROM brew.registry.redhat.io/rh-osbs/openshift-golang-builder:v1.23 AS builder
 
 WORKDIR /opt/app-root/src
 
